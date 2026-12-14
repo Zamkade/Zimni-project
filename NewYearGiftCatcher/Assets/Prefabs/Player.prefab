@@ -170,7 +170,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   rb: {fileID: 8017291120539349507}
   groundCheck: {fileID: 7169813358308637988}
-  spawnPoint: {fileID: 0}
   floorLayer:
     serializedVersion: 2
     m_Bits: 64

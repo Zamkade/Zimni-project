@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class Present : MonoBehaviour
 {
+    [SerializeField] private ScoreCounter outScore;
     [SerializeField] private LayerMask floor;
     [SerializeField] private Transform present;
     [SerializeField] private Rigidbody2D rb;
@@ -23,10 +24,15 @@ public class Present : MonoBehaviour
             present.GetComponent <SpriteRenderer>().color = Color.white;
         }
     }
-    public void Transform()
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        outScore.ChangeScore(baseValue);
+        Destroy(gameObject);
+    }
+    private void Transform()
     {
         present.GetComponent<SpriteRenderer>().sprite = loot;
         baseValue = value;
-        rb.linearVelocityY = 2;
+        rb.linearVelocityY = 3;
     }
 }

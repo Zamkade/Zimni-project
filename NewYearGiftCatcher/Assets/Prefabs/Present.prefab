@@ -149,8 +149,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 1
+  m_AngularDamping: 1
   m_GravityScale: 0.3
   m_Material: {fileID: 0}
   m_IncludeLayers:
@@ -178,9 +178,6 @@ MonoBehaviour:
   floor:
     serializedVersion: 2
     m_Bits: 64
-  player:
-    serializedVersion: 2
-    m_Bits: 8
   present: {fileID: 7895821181951691557}
   rb: {fileID: 2374439543847581751}
   cover: {fileID: 7482667652216324306, guid: 48e93eef0688c4a259cb0eddcd8661f7, type: 3}

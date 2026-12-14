@@ -2,17 +2,16 @@ using UnityEngine;
 
 public class PlayerMovment : MonoBehaviour
 {
+    [SerializeField] private Rigidbody2D rb;
+    [SerializeField] private Transform groundCheck;
+    [SerializeField] private LayerMask floorLayer;
+    [SerializeField] private float baseSpeed;
+    [SerializeField] private float baseJumpForce;
+
     private float horizontal;
     private float speed;
     private float jumpForce;
     private bool isFacingRight;
-
-    [SerializeField] private Rigidbody2D rb;
-    [SerializeField] private Transform groundCheck;
-    [SerializeField] private LayerMask floorLayer;
-    [SerializeField] private LayerMask outLayer;
-    [SerializeField] private float baseSpeed;
-    [SerializeField] private float baseJumpForce;
 
     private void Awake()
     {
