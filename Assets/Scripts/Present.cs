@@ -3,7 +3,7 @@ using UnityEngine;
 public class Present : MonoBehaviour
 {
     [SerializeField] private ScoreCounter outScore;
-    [SerializeField] private LayerMask floor;
+    [SerializeField] private LayerMask player;
     [SerializeField] private Transform present;
     [SerializeField] private Rigidbody2D rb;
     [SerializeField] private Sprite cover;
@@ -26,8 +26,16 @@ public class Present : MonoBehaviour
     }
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        outScore.ChangeScore(baseValue);
-        Destroy(gameObject);
+        if(Physics2D.OverlapCircle(present.position, 0.75f, player))
+        {
+            outScore.ChangeScore(baseValue);
+            Destroy(gameObject);
+        }
+        else
+        {
+            outScore.ChangeScore(0-baseValue);
+            Destroy(gameObject);
+        }
     }
     private void Transform()
     {

@@ -175,9 +175,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f8148ed52defd4f46a07a02ff492895c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  floor:
+  outScore: {fileID: 0}
+  player:
     serializedVersion: 2
-    m_Bits: 64
+    m_Bits: 8
   present: {fileID: 7895821181951691557}
   rb: {fileID: 2374439543847581751}
   cover: {fileID: 7482667652216324306, guid: 48e93eef0688c4a259cb0eddcd8661f7, type: 3}
