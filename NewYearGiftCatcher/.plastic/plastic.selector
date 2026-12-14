@@ -1,0 +1,4 @@
+repository "NewYearGiftCatcher/NewYearGiftCatcher@10170941841687@cloud"
+  path "/"
+    br "/main"
+    co "/main"
