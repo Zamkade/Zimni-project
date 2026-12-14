@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 2374439543847581751}
   - component: {fileID: 3047327137464147882}
   m_Layer: 8
-  m_Name: Present
+  m_Name: PresentTransformer
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -29,7 +29,7 @@ Transform:
   m_GameObject: {fileID: 117439943295803894}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.55, y: 9.78, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -175,7 +175,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f8148ed52defd4f46a07a02ff492895c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  outScore: {fileID: 0}
   player:
     serializedVersion: 2
     m_Bits: 8
@@ -183,4 +182,5 @@ MonoBehaviour:
   rb: {fileID: 2374439543847581751}
   cover: {fileID: 7482667652216324306, guid: 48e93eef0688c4a259cb0eddcd8661f7, type: 3}
   loot: {fileID: -2413806693520163455, guid: ebe73ca9363db456bacf42c025bb4847, type: 3}
-  value: 1
+  value: 5
+  baseValue: 1

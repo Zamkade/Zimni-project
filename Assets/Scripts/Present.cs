@@ -2,16 +2,19 @@ using UnityEngine;
 
 public class Present : MonoBehaviour
 {
-    [SerializeField] private ScoreCounter outScore;
     [SerializeField] private LayerMask player;
     [SerializeField] private Transform present;
     [SerializeField] private Rigidbody2D rb;
     [SerializeField] private Sprite cover;
     [SerializeField] private Sprite loot;
     [SerializeField] private int value;
+    [SerializeField] private int baseValue;
 
-    private int baseValue = 1;
-
+    private ScoreCounter outScore;
+    public void Setup(ScoreCounter script)
+    {
+        outScore = script;
+    }
     private void Awake()
     {
         present.GetComponent<SpriteRenderer>().sprite = cover;
