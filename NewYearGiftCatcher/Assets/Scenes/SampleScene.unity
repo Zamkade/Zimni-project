@@ -489,8 +489,8 @@ Transform:
   m_GameObject: {fileID: 485089952}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.0202, y: -4.4734, z: 0}
-  m_LocalScale: {x: 24, y: 0.9428, z: 1}
+  m_LocalPosition: {x: -0.019048, y: -4.4734, z: 0}
+  m_LocalScale: {x: 18.24, y: 0.9428, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 443763862}
@@ -1041,6 +1041,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7895821181951691557, guid: 435bce85008fb1c4c9d8bbb17cc4cd78, type: 3}
   m_PrefabInstance: {fileID: 1399795373247378427}
   m_PrefabAsset: {fileID: 0}
+--- !u!50 &1452448245 stripped
+Rigidbody2D:
+  m_CorrespondingSourceObject: {fileID: 2374439543847581751, guid: 435bce85008fb1c4c9d8bbb17cc4cd78, type: 3}
+  m_PrefabInstance: {fileID: 1399795373247378427}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1755549498
 GameObject:
   m_ObjectHideFlags: 0
@@ -1156,13 +1161,17 @@ PrefabInstance:
       value: Present
       objectReference: {fileID: 0}
     - target: {fileID: 3047327137464147882, guid: 435bce85008fb1c4c9d8bbb17cc4cd78, type: 3}
+      propertyPath: rb
+      value: 
+      objectReference: {fileID: 1452448245}
+    - target: {fileID: 3047327137464147882, guid: 435bce85008fb1c4c9d8bbb17cc4cd78, type: 3}
       propertyPath: loot
       value: 
-      objectReference: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
+      objectReference: {fileID: -2413806693520163455, guid: ebe73ca9363db456bacf42c025bb4847, type: 3}
     - target: {fileID: 3047327137464147882, guid: 435bce85008fb1c4c9d8bbb17cc4cd78, type: 3}
       propertyPath: cover
       value: 
-      objectReference: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+      objectReference: {fileID: 7482667652216324306, guid: 48e93eef0688c4a259cb0eddcd8661f7, type: 3}
     - target: {fileID: 3047327137464147882, guid: 435bce85008fb1c4c9d8bbb17cc4cd78, type: 3}
       propertyPath: present
       value: 
@@ -1228,6 +1237,18 @@ PrefabInstance:
       propertyPath: spawnPoint
       value: 
       objectReference: {fileID: 325099819}
+    - target: {fileID: 580381608247397743, guid: 9f62f1557184a9d4b9a6ab36f8b73e9f, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 580381608247397743, guid: 9f62f1557184a9d4b9a6ab36f8b73e9f, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 580381608247397743, guid: 9f62f1557184a9d4b9a6ab36f8b73e9f, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1210918147612947661, guid: 9f62f1557184a9d4b9a6ab36f8b73e9f, type: 3}
       propertyPath: m_Name
       value: Player

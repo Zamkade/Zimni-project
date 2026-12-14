@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 2497547984218489019}
   - component: {fileID: 2374439543847581751}
   - component: {fileID: 3047327137464147882}
-  m_Layer: 6
+  m_Layer: 8
   m_Name: Present
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -175,6 +175,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f8148ed52defd4f46a07a02ff492895c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  floor:
+    serializedVersion: 2
+    m_Bits: 64
+  player:
+    serializedVersion: 2
+    m_Bits: 8
   present: {fileID: 7895821181951691557}
-  cover: {fileID: 0}
-  loot: {fileID: 0}
+  rb: {fileID: 2374439543847581751}
+  cover: {fileID: 7482667652216324306, guid: 48e93eef0688c4a259cb0eddcd8661f7, type: 3}
+  loot: {fileID: -2413806693520163455, guid: ebe73ca9363db456bacf42c025bb4847, type: 3}
+  value: 1

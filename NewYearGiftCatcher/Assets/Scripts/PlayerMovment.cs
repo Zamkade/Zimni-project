@@ -9,7 +9,6 @@ public class PlayerMovment : MonoBehaviour
 
     [SerializeField] private Rigidbody2D rb;
     [SerializeField] private Transform groundCheck;
-    [SerializeField] private Transform spawnPoint;
     [SerializeField] private LayerMask floorLayer;
     [SerializeField] private LayerMask outLayer;
     [SerializeField] private float baseSpeed;

@@ -2,7 +2,9 @@ using UnityEngine;
 
 public class Present : MonoBehaviour
 {
+    [SerializeField] private LayerMask floor;
     [SerializeField] private Transform present;
+    [SerializeField] private Rigidbody2D rb;
     [SerializeField] private Sprite cover;
     [SerializeField] private Sprite loot;
     [SerializeField] private int value;
@@ -25,5 +27,6 @@ public class Present : MonoBehaviour
     {
         present.GetComponent<SpriteRenderer>().sprite = loot;
         baseValue = value;
+        rb.linearVelocityY = 2;
     }
 }
