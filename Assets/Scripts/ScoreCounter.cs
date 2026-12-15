@@ -14,6 +14,14 @@ public class ScoreCounter : MonoBehaviour
     {
         score += change ;
         UpdateUI();
+        if (score < 0)
+        {
+            Debug.Log("Loose");
+        }
+        else if(score > 1000)
+        {
+            Debug.Log("Win");
+        }
     }
     private void UpdateUI()
     {

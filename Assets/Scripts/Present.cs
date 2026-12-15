@@ -29,8 +29,15 @@ public class Present : MonoBehaviour
     {
         if(present.GetComponent<SpriteRenderer>().color == Color.gray)
         {
-            Transform();
-            present.GetComponent <SpriteRenderer>().color = Color.white;
+            if (isBomb)
+            {
+                Destroy(gameObject);
+            }
+            else
+            {
+                Transform();
+                present.GetComponent<SpriteRenderer>().color = Color.white;
+            }
         }
     }
     private void OnCollisionEnter2D(Collision2D collision)
@@ -60,21 +67,22 @@ public class Present : MonoBehaviour
         StartCoroutine(Warning());
         yield return new WaitForSeconds(2);
         Transform();
-        yield return new WaitForSeconds(1.5f);
+        yield return new WaitForSeconds(1f);
         StartCoroutine(Explode());
     }
     private IEnumerator Warning()
     {
-        yield return new WaitForSeconds(1);
+        yield return new WaitForSeconds(1f);
         present.GetComponent<SpriteRenderer>().color = Color.red;
-        yield return new WaitForSeconds(1);
+        yield return new WaitForSeconds(1f);
         present.GetComponent<SpriteRenderer>().color = Color.white;
     }
     private IEnumerator Explode()
     {
-        Vector3 expand = present.localScale*5;
+        Vector3 expand = present.localScale*10;
+        rb.mass *= 10;
         present.GetComponent<Collider2D>().transform.localScale = expand;
-        yield return new WaitForSeconds(1.5f);
+        yield return new WaitForSeconds(2f);
         Destroy(gameObject);
     }
 }
