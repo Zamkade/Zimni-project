@@ -196,12 +196,14 @@ MonoBehaviour:
   - {fileID: 1906360256}
   - {fileID: 1312583302}
   - {fileID: 1166506300}
+  - {fileID: 1906360256}
   prefabs:
   - {fileID: 5290517257586291715, guid: 2dcf3980c5292674ebd9f01a428d1cd3, type: 3}
   - {fileID: 117439943295803894, guid: 7a8f84997acf8444b92926a741d3fc51, type: 3}
   - {fileID: 117439943295803894, guid: fde3685ba8b974d4bb120735e8878ead, type: 3}
   - {fileID: 117439943295803894, guid: 04705bc10c65b024b977062186cb062e, type: 3}
   - {fileID: 9017769698144792166, guid: 0efc14b5085270d4e97d3a4dfe2bc895, type: 3}
+  - {fileID: 6989152755380634477, guid: 2a674d1b5398ce245a01b38f5e8bf350, type: 3}
   scoreCounter: {fileID: 6989322}
 --- !u!1 &443763861
 GameObject:

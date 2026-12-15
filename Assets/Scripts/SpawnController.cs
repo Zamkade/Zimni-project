@@ -16,7 +16,7 @@ public class SpawnController : MonoBehaviour
     }
     private IEnumerator Tutorial(int i)
     {
-        yield return new WaitForSeconds(5f*i - i*i);
+        yield return new WaitForSeconds(5.5f*i - i*i);
         var instanse = Instantiate(prefabs[i],spawns[i]);
         var present = instanse.GetComponent<Present>();
         present.Setup(scoreCounter);

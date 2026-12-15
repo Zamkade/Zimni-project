@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 public class Present : MonoBehaviour
@@ -9,6 +10,7 @@ public class Present : MonoBehaviour
     [SerializeField] private Sprite loot;
     [SerializeField] private int value;
     [SerializeField] private int baseValue;
+    [SerializeField] private bool isBomb;
 
     private ScoreCounter outScore;
     public void Setup(ScoreCounter script)
@@ -18,6 +20,10 @@ public class Present : MonoBehaviour
     private void Awake()
     {
         present.GetComponent<SpriteRenderer>().sprite = cover;
+        if (isBomb)
+        {
+            StartCoroutine(Bomb());
+        }
     }
     private void Update()
     {
@@ -45,5 +51,30 @@ public class Present : MonoBehaviour
         present.GetComponent<SpriteRenderer>().sprite = loot;
         baseValue = value;
         rb.linearVelocityY = 3;
+    }
+    private IEnumerator Bomb()
+    {
+        yield return new WaitForSeconds(1);
+        StartCoroutine(Warning());
+        yield return new WaitForSeconds(2);
+        StartCoroutine(Warning());
+        yield return new WaitForSeconds(2);
+        Transform();
+        yield return new WaitForSeconds(1.5f);
+        StartCoroutine(Explode());
+    }
+    private IEnumerator Warning()
+    {
+        yield return new WaitForSeconds(1);
+        present.GetComponent<SpriteRenderer>().color = Color.red;
+        yield return new WaitForSeconds(1);
+        present.GetComponent<SpriteRenderer>().color = Color.white;
+    }
+    private IEnumerator Explode()
+    {
+        Vector3 expand = present.localScale*5;
+        present.GetComponent<Collider2D>().transform.localScale = expand;
+        yield return new WaitForSeconds(1.5f);
+        Destroy(gameObject);
     }
 }
