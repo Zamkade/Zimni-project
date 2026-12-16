@@ -1,10 +1,12 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class PlayerMovment : MonoBehaviour
 {
     [SerializeField] private Rigidbody2D rb;
     [SerializeField] private Transform groundCheck;
     [SerializeField] private LayerMask floorLayer;
+    [SerializeField] private LayerMask outLayer;
     [SerializeField] private float baseSpeed;
     [SerializeField] private float baseJumpForce;
 
@@ -38,6 +40,10 @@ public class PlayerMovment : MonoBehaviour
     }
     private bool IsGrounded()
     {
+        if (Physics2D.OverlapCircle(groundCheck.position, 0.5f, outLayer))
+        {
+            SceneManager.LoadScene(1);
+        }
         return Physics2D.OverlapCircle(groundCheck.position, 0.25f, floorLayer);
     }
     private void Flip()

@@ -80,7 +80,6 @@ public class Present : MonoBehaviour
     private IEnumerator Explode()
     {
         Vector3 expand = present.localScale*10;
-        rb.mass *= 10;
         present.GetComponent<Collider2D>().transform.localScale = expand;
         yield return new WaitForSeconds(2f);
         Destroy(gameObject);

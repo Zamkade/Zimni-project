@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class ScoreCounter : MonoBehaviour
 {
@@ -14,13 +15,9 @@ public class ScoreCounter : MonoBehaviour
     {
         score += change ;
         UpdateUI();
-        if (score < 0)
+        if(score >= 1000)
         {
-            Debug.Log("Loose");
-        }
-        else if(score > 1000)
-        {
-            Debug.Log("Win");
+            SceneManager.LoadScene(2);
         }
     }
     private void UpdateUI()
