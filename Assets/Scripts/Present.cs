@@ -11,6 +11,9 @@ public class Present : MonoBehaviour
     [SerializeField] private int value;
     [SerializeField] private int baseValue;
     [SerializeField] private bool isBomb;
+    [SerializeField] private AudioClip open;
+    [SerializeField] private AudioClip pickUp;
+    [SerializeField] private AudioClip explode;
 
     private ScoreCounter outScore;
     public void Setup(ScoreCounter script)
@@ -31,6 +34,7 @@ public class Present : MonoBehaviour
         {
             if (isBomb)
             {
+                SoundManager.instance.PlaySound(open, present);
                 Destroy(gameObject);
             }
             else
@@ -44,17 +48,34 @@ public class Present : MonoBehaviour
     {
         if(Physics2D.OverlapCircle(present.position, 0.75f, player))
         {
+            if (baseValue>0)
+            {
+                SoundManager.instance.PlaySound(pickUp,present);
+            }
+            else
+            {
+                SoundManager.instance.PlaySound(explode,present);
+            }
             outScore.ChangeScore(baseValue);
             Destroy(gameObject);
         }
         else
         {
+            if (baseValue < 0)
+            {
+                SoundManager.instance.PlaySound(pickUp, present);
+            }
+            else
+            {
+                SoundManager.instance.PlaySound(explode, present);
+            }
             outScore.ChangeScore(0-baseValue);
             Destroy(gameObject);
         }
     }
     private void Transform()
     {
+        SoundManager.instance.PlaySound(open, present);
         present.GetComponent<SpriteRenderer>().sprite = loot;
         baseValue = value;
         rb.linearVelocityY = 3;
@@ -81,6 +102,7 @@ public class Present : MonoBehaviour
     {
         Vector3 expand = present.localScale*10;
         present.GetComponent<Collider2D>().transform.localScale = expand;
+        SoundManager.instance.PlaySound(explode, present);
         yield return new WaitForSeconds(2f);
         Destroy(gameObject);
     }

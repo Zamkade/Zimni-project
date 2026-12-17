@@ -184,3 +184,7 @@ MonoBehaviour:
   loot: {fileID: 7482667652216324306, guid: 75f5f34dc1b5347e0b8351032682f224, type: 3}
   value: -2
   baseValue: -1
+  isBomb: 0
+  open: {fileID: 8300000, guid: e233c5bc67deed9469a0eb38a541f4aa, type: 3}
+  pickUp: {fileID: 8300000, guid: f9102b7fe844f0d4e8ef81e98b715d63, type: 3}
+  explode: {fileID: 8300000, guid: f5ec6fd7058925e4ebbaefaa995583ea, type: 3}

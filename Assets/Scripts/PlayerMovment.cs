@@ -9,6 +9,8 @@ public class PlayerMovment : MonoBehaviour
     [SerializeField] private LayerMask outLayer;
     [SerializeField] private float baseSpeed;
     [SerializeField] private float baseJumpForce;
+    [SerializeField] private AudioClip jump;
+    [SerializeField] private AudioClip walk;
 
     private float horizontal;
     private float speed;
@@ -32,6 +34,7 @@ public class PlayerMovment : MonoBehaviour
         if (Input.GetButtonDown("Jump") && IsGrounded())
         {
             rb.linearVelocity = new Vector2(rb.linearVelocityX, jumpForce);
+            SoundManager.instance.PlaySound(jump,groundCheck);
         }
         if (Input.GetButtonUp("Jump") && rb.linearVelocityY > 0f)
         {

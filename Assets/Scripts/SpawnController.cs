@@ -28,7 +28,7 @@ public class SpawnController : MonoBehaviour
     }
     private IEnumerator EndTutorial()
     {
-        yield return new WaitForSeconds(10f);
+        yield return new WaitForSeconds(5f);
         StartCoroutine(Endless());
     }
     private IEnumerator Endless()
@@ -36,7 +36,7 @@ public class SpawnController : MonoBehaviour
         bool play = true;
         while (play)
         {
-            yield return new WaitForSeconds(Random.Range(0, 5));
+            yield return new WaitForSeconds(Random.Range(0.5f, 4));
             int i = Random.Range(0, prefabs.Length);
             int k = Random.Range(0, spawns.Length-1);
             var instanse = Instantiate(prefabs[i], spawns[k]);
