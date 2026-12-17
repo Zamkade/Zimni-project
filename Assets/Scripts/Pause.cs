@@ -5,7 +5,7 @@ using UnityEngine.UI;
 public class Pause : MonoBehaviour
 {
     [SerializeField] private Button toPause;
-    [SerializeField] private TextMeshProUGUI pauseText;
+    [SerializeField] private GameObject scripts;
     [SerializeField] private GameObject panel;
     private bool isPaused;
     private void Awake()
@@ -18,14 +18,14 @@ public class Pause : MonoBehaviour
         {
             isPaused = false;
             Time.timeScale = 1;
-            pauseText.text = "";
+            scripts.SetActive(true);
             panel.SetActive(false);
         }
         else
         {
             isPaused = true;
             Time.timeScale = 0;
-            pauseText.text = "PAUSED";
+            scripts.SetActive(false);
             panel.SetActive(true);
         }
     }

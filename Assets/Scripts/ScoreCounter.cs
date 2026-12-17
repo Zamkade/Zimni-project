@@ -5,6 +5,7 @@ using UnityEngine.SceneManagement;
 public class ScoreCounter : MonoBehaviour
 {
     [SerializeField] TextMeshProUGUI scoreOut;
+    [SerializeField] private int quota;
     private int score;
 
     private void Awake()
@@ -15,13 +16,13 @@ public class ScoreCounter : MonoBehaviour
     {
         score += change ;
         UpdateUI();
-        if(score >= 1000)
+        if(score >= quota)
         {
             SceneManager.LoadScene(2);
         }
     }
     private void UpdateUI()
     {
-        scoreOut.text = $"Score: {score}";
+        scoreOut.text = $"Score: {score}/{quota}";
     }
 }
