@@ -81,7 +81,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: -9095717837082945937, guid: 34587324d412940a79d530020c957dc0, type: 3}
+  m_Sprite: {fileID: 3639029402337438409, guid: a8e50bc524d0a1e4db38a92e2d6a892b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -178,6 +178,8 @@ MonoBehaviour:
     m_Bits: 0
   baseSpeed: 15
   baseJumpForce: 16
+  jump: {fileID: 0}
+  walk: {fileID: 0}
 --- !u!1 &5532500299678990000
 GameObject:
   m_ObjectHideFlags: 0

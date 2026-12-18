@@ -181,7 +181,7 @@ MonoBehaviour:
   present: {fileID: 7895821181951691557}
   rb: {fileID: 2374439543847581751}
   cover: {fileID: 6864552929744121129, guid: c52f3e0bd352523448386887263ccb31, type: 3}
-  loot: {fileID: 3639029402337438409, guid: a8e50bc524d0a1e4db38a92e2d6a892b, type: 3}
+  loot: {fileID: 7856563390881891110, guid: fa5f2b600e0cd8049b119edb2b077fe6, type: 3}
   value: 10
   baseValue: 1
   isBomb: 0
