@@ -516,7 +516,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -0.51, y: 4.4997, z: 0}
-  m_LocalScale: {x: 0.045477062, y: 10, z: 1}
+  m_LocalScale: {x: 0.045477062, y: 20, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 485089954}
@@ -764,7 +764,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 0.47245988, g: 0.82641506, b: 0.8130593, a: 1}
+  m_Color: {r: 0.47245988, g: 0.82641506, b: 0.8130593, a: 0}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -1834,8 +1834,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "A-D-Space - Move                    Catch Circles\nOpen boxes whith LMB            
-    Let Triangles fall             \nCatch With your character!       Destroy Hexagons"
+  m_text: "A-D-Space - Move\nOpen boxes whith LMB        \nCatch With your character!"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -2877,7 +2876,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0.5104, y: 4.4997, z: 0}
-  m_LocalScale: {x: 0.045477062, y: 10, z: 1}
+  m_LocalScale: {x: 0.045477062, y: 20, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 485089954}
@@ -3388,8 +3387,8 @@ Transform:
   m_GameObject: {fileID: 1470278170}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 10}
-  m_LocalScale: {x: 18, y: 10, z: 1}
+  m_LocalPosition: {x: 0, y: 0.34, z: 10}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 519420032}
@@ -3438,8 +3437,8 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: -5
-  m_Sprite: {fileID: 7482667652216324306, guid: 75f5f34dc1b5347e0b8351032682f224, type: 3}
-  m_Color: {r: 0.31905305, g: 0.4118231, b: 0.4415095, a: 1}
+  m_Sprite: {fileID: 4001719199408662781, guid: ff5c50635fbcf024cad0238ac5428364, type: 3}
+  m_Color: {r: 0.9339622, g: 0.9834906, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0

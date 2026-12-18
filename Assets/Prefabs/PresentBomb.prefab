@@ -180,8 +180,8 @@ MonoBehaviour:
     m_Bits: 8
   present: {fileID: 901692938807091904}
   rb: {fileID: 7652647720906568714}
-  cover: {fileID: 7482667652216324306, guid: 48e93eef0688c4a259cb0eddcd8661f7, type: 3}
-  loot: {fileID: -2135585597343286014, guid: eed45a33cd08446c8b88325cf82fc52f, type: 3}
+  cover: {fileID: 6864552929744121129, guid: c52f3e0bd352523448386887263ccb31, type: 3}
+  loot: {fileID: -1023680320622782381, guid: 8381f86f32cbf63479ade07a6eaa80ed, type: 3}
   value: 0
   baseValue: 0
   isBomb: 1
